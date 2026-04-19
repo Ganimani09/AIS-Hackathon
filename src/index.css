@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-slate-800/60 backdrop-blur-md border border-white/10 rounded-xl p-6 shadow-xl transition-all;
+  }
+  .glass-panel:hover {
+    @apply border-white/20 shadow-[0_0_20px_rgba(59,130,246,0.2)];
+  }
+}
+
+body {
+  @apply bg-slate-950 text-slate-50 min-h-screen bg-fixed;
+  background-image: radial-gradient(circle at top right, #1e1b4b, #0f172a 40%, #020617);
+}
